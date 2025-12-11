@@ -1,0 +1,160 @@
+// Data for all the London locations featured on the website 
+// Each location includes information for the cards, detail pages, and filtering
+export const locations = [
+  {
+    id: 1,
+    name: "Borough Market",
+    area: "Southwark",
+    category: "Food",
+    cost: "££",
+    image: "/images/image1.jpg",
+    shortDescription: "Historic food market with artisan vendors and international cuisine.",
+    fullDescription: "One of London's oldest markets, Borough Market offers incredible street food, fresh produce, and artisan goods. Perfect for food lovers!",
+    hours: "Mon-Sat: 10am-5pm",
+    transport: "London Bridge Station"
+  },
+  {
+    id: 2,
+    name: "Shoreditch Street Art",
+    area: "Shoreditch",
+    category: "Art",
+    cost: "Free",
+    image: "/images/image11.jpg",
+    shortDescription: "Explore vibrant street art and graffiti in London's creative hub.",
+    fullDescription: "Walk through Brick Lane and surrounding streets to discover amazing street art by world-renowned artists like Banksy and local talent.",
+    hours: "Always open",
+    transport: "Shoreditch High Street Station"
+  },
+  {
+    id: 3,
+    name: "Hyde Park",
+    area: "Central London",
+    category: "Parks",
+    cost: "Free",
+    image: "/images/image12.jpg",
+    shortDescription: "Massive royal park perfect for picnics, bike rides, and relaxation.",
+    fullDescription: "One of London's largest parks with Serpentine Lake, bike rentals, and beautiful gardens. Great for a peaceful escape from the city.",
+    hours: "5am-Midnight",
+    transport: "Hyde Park Corner Station"
+  },
+  {
+    id: 4,
+    name: "Camden Market",
+    area: "Camden Town",
+    category: "Food",
+    cost: "££",
+    image: "/images/image13.jpg",
+    shortDescription: "Eclectic market with vintage fashion, crafts, and global street food.",
+    fullDescription: "A maze of stalls selling everything from vintage clothes to handmade jewelry, plus amazing international food from around the world.",
+    hours: "Daily: 10am-6pm",
+    transport: "Camden Town Station"
+  },
+  {
+    id: 5,
+    name: "Tate Modern",
+    area: "Bankside",
+    category: "Art",
+    cost: "Free",
+    image: "/images/image14.jpg",
+    shortDescription: "World-class modern and contemporary art museum.",
+    fullDescription: "Free entry to stunning contemporary art exhibitions in a converted power station. The rooftop terrace offers amazing Thames views.",
+    hours: "Daily: 10am-6pm",
+    transport: "Southwark Station"
+  }, 
+  {
+    id: 6, 
+    name: "London Bridge", 
+    area: "Southwark", 
+    category: "Entertainment", 
+    cost: "Free", 
+    image: "/images/image2.jpg", 
+    shortDescription: "Iconic Thames crossing with stunning views of Tower Bridge and the city.", 
+    fullDescription: "Walk across this historic bridge for incredible views of the Thames, Tower Bridge, and the London skyline. A perfect spot for photos and river walks.", 
+    hours: "Always open", 
+    transport: "London Bridge Station"
+  }, 
+  {
+    id: 7, 
+    name: "Harrods", 
+    area: "Knightsbridge", 
+    category: "Entertainment", 
+    cost: "£££", 
+    image: "/images/image3.jpg", 
+    shortDescription: "World famous luxury department store with stunning architecture.", 
+    fullDescription: "Experience one of the world's most iconic department stores. Even if you're not shopping, it's worth visiting for the incredible food halls, beautiful window displays, and elegant interior design.", 
+    hours: "Mon-Sat: 10am-9pm, Sun: 11:30am-6pm", 
+    transport: "Knightsbridge Station"
+  }, 
+  {
+    id: 8, 
+    name: "Westminster Abbey", 
+    area: "Westminster", 
+    category: "Art", 
+    cost: "£££", 
+    image: "/images/image4.jpg", 
+    shortDescription: "Historic Gothic church and UNESCO World Heritage Site.", 
+    fullDescription: "This stunning Gothic abbey has hosted royal coronations, weddings, and burials for over 1000 years. Marvel at the incredible architecture, Poets' Corner, and royal tombs. The entry requires a ticket, but the exterior alone is breathtaking.", 
+    hours: "Mon-Sat: 9:30 am-3:30 pm (closed Sundays for worship)", 
+    transport: "Westminster Station"
+  }, 
+  {
+    id: 9, 
+    name: "Madame Tussauds", 
+    area: "Marylebone", 
+    category: "Entertainment", 
+    cost: "£££", 
+    image: "/images/image5.jpg", 
+    shortDescription: "World famous wax museum featuring lifelike celebrity figures", 
+    fullDescription: "Take pictures with incredibly realistic wax figures of celebrities, historical figures, and royalty. Book tickets online in advance for better prices!", 
+    hours: "Daily: 10am-4pm (extended hours on weekends)", 
+    transport: "Baker Street Station" 
+  }, 
+  {
+    id: 10, 
+    name: "Buckingham Palace", 
+    area: "Westminster", 
+    category: "Entertainment", 
+    cost: "Free", 
+    image: "/images/image6.jpg", 
+    shortDescription: "The official residence of the British monarch and iconic London landmark", 
+    fullDescription: "Visit the Queen's official residence and witness the famous Changing of the Guard ceremony. The palace's grand front and gates make it a place for perfect photos. State rooms are open to visitors during summer months (ticketed), but viewing from the outside is always free!", 
+    hours: "Changing of the Guard: 11am (Mon, Wed, Fri, Sun)", 
+    transport: "Victoria Station or Green Park Station"
+  }, 
+  {
+    id: 11, 
+    name: "Wimbledon", 
+    area: "Wimbledon", 
+    category: "Entertainment", 
+    cost: "££", 
+    image: "/images/image7.jpg", 
+    shortDescription: "Home of the world's most prestigious tennis tournament", 
+    fullDescription: "Visit the legendary All England Lawn Tennis Club, home of the Wimbledon championships. Tour the museum to see tennis history and trophies. During the tournament (late June-early July), you can queue for ground passes or book tickets in advance for an unforgettable experience!", 
+    hours: "Museum: Daily 10am-5pm (closed during tournament fortnight)", 
+    transport: "Wimbledon Station or Southfields Station"
+  }, 
+  {
+    id: 12, 
+    name: "London Eye", 
+    area: "South Bank", 
+    category: "Entertainment", 
+    cost: "£££", 
+    image: "/images/image8.jpg", 
+    shortDescription: "Iconic giant Ferris wheel offering breathtaking panoramic city views.", 
+    fullDescription: "Experience London from 135 meters above the Thames on this famous observation wheel. Each rotation takes about 30 minutes, giving you stunning 360 degree views of landmarks like Big Ben, St. Paul's Cathedral, and the entire London skyline. Book tickets online in advance to skip the queues!", 
+    hours: "Daily: 11am-6pm (hours vary by season)", 
+    transport: "Waterloo Station or Westminster Station"
+  }, 
+{
+    id: 13, 
+    name: "Big Ben", 
+    area: "Westminster", 
+    category: "Entertainment", 
+    cost: "Free", 
+    image: "/images/image9.jpg", 
+    shortDescription: "London's most iconic clock tower and symbol of the city.", 
+    fullDescription: "Marvel at this world famous gothic clock tower, officially known as Elizabeth Tower. Standing tall beside the Houses of Parliament, Big Ben is one of London's most photographed landmarks. The best views are from Westminster Bridge or Parliament Square. While tours of the interior are limited, the exterior is stunning and completely free to admire!", 
+    hours: "Always viewable from outside", 
+    transport: "Westminster Station"
+}
+];
